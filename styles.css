@@ -1,0 +1,288 @@
+/*--------------------------------------------------
+GENERAL
+--------------------------------------------------*/
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+
+    margin:0;
+    padding:15px;
+
+    background:#f3f3f3;
+
+    font-family:Arial,Helvetica,sans-serif;
+
+}
+
+/*--------------------------------------------------
+HEADINGS
+--------------------------------------------------*/
+
+h1{
+
+    margin-top:0;
+
+    text-align:center;
+
+    font-size:34px;
+
+}
+
+h2{
+
+    margin-top:5px;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+    font-size:30px;
+
+}
+
+/*--------------------------------------------------
+BUTTONS
+--------------------------------------------------*/
+
+button{
+
+    width:100%;
+
+    padding:18px;
+
+    margin-top:10px;
+
+    font-size:24px;
+
+    border:none;
+
+    border-radius:10px;
+
+}
+
+#btnNew{
+
+    background:#1976d2;
+
+    color:white;
+
+}
+
+#btnSave{
+
+    background:#2e7d32;
+
+    color:white;
+
+}
+
+#btnDelete{
+
+    background:#c62828;
+
+    color:white;
+
+}
+
+#btnBack{
+
+    background:#666;
+
+    color:white;
+
+}
+
+/*--------------------------------------------------
+TASK LIST
+--------------------------------------------------*/
+
+.taskCard{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:18px;
+
+    margin-top:15px;
+
+    box-shadow:0 2px 6px rgba(0,0,0,.20);
+
+    cursor:pointer;
+
+}
+
+.taskID{
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:#1976d2;
+
+}
+
+.taskTitle{
+
+    margin-top:8px;
+
+    font-size:26px;
+
+    font-weight:bold;
+
+}
+
+.taskStatus{
+
+    margin-top:8px;
+
+    font-size:20px;
+
+    color:#666;
+
+}
+
+.taskPriority{
+
+    margin-top:5px;
+
+    font-size:18px;
+
+    color:#999;
+
+}
+
+/*--------------------------------------------------
+EDIT SCREEN
+--------------------------------------------------*/
+
+label{
+
+    display:block;
+
+    margin-top:25px;
+
+    margin-bottom:8px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    font-size:22px;
+
+}
+
+select{
+
+    width:100%;
+
+    padding:15px;
+
+    font-size:22px;
+
+}
+
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    font-size:22px;
+
+    resize:vertical;
+
+    min-height:220px;
+
+}
+
+/*--------------------------------------------------
+BOTTOM BUTTONS
+--------------------------------------------------*/
+
+.buttonRow{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:30px;
+
+}
+
+.buttonRow button{
+
+    flex:1;
+
+}
+
+/*--------------------------------------------------
+TOGGLE
+--------------------------------------------------*/
+
+.toggleRow{
+
+    margin-top:15px;
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+}
+
+.toggleRow label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin:0;
+
+}
+
+.toggleRow input{
+
+    width:28px;
+
+    height:28px;
+
+}
+
+/*--------------------------------------------------
+HIDDEN PAGE
+--------------------------------------------------*/
+
+.hidden{
+
+    display:none;
+
+}
+
+/*--------------------------------------------------
+VERSION
+--------------------------------------------------*/
+
+#footerVersion{
+
+    margin-top:30px;
+
+    text-align:center;
+
+    color:#888;
+
+    font-size:16px;
+
+}

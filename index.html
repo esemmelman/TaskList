@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Personal Task List</title>
+
+<link rel="stylesheet"
+      href="styles.css">
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1976d2">
+
+</head>
+
+<body>
+
+<div id="listPage">
+
+    <h1>Personal Task List</h1>
+
+    <button id="btnNew">
+        + New Task
+    </button>
+
+<div class="toggleRow">
+
+    <label>
+
+        <input
+            type="checkbox"
+            id="chkShowAll">
+
+        Show Open and Closed Tasks
+
+    </label>
+
+</div>
+
+    <div id="taskList">
+
+    </div>
+
+</div>
+
+<div id="editPage"
+     class="hidden">
+
+    <button id="btnBack">
+        ← Back
+    </button>
+
+    <h2 id="lblID">
+        Task #1001
+    </h2>
+
+    <label>
+        Task
+    </label>
+
+    <input id="txtTask"
+           type="text">
+
+    <label>
+        Status
+    </label>
+
+    <select id="cmbStatus">
+
+        <option>Open</option>
+
+        <option>Waiting</option>
+
+        <option>Closed</option>
+
+    </select>
+
+    <label>
+        Priority
+    </label>
+
+    <select id="cmbPriority">
+
+        <option>High</option>
+
+        <option>Medium</option>
+
+        <option>Low</option>
+
+    </select>
+
+    <label>
+        Notes
+    </label>
+
+    <textarea id="txtNotes"
+              rows="8"></textarea>
+
+    <div class="buttonRow">
+
+        <button id="btnSave">
+            Save
+        </button>
+
+        <button id="btnDelete">
+            Delete
+        </button>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+<footer id="footerVersion">
+
+    Version 0.1
+
+</footer>
+
+<script>
+
+if ("serviceWorker" in navigator) {
+
+    navigator.serviceWorker.register("service-worker.js");
+
+}
+
+</script>
+
+</body>
+
+</html>
